@@ -7,7 +7,7 @@ export interface Project {
   challenge: string
   solution: string
   contribution: string
-  softSkills: string
+  softSkills?: string
   stack: string[]
   url: string
   monogram: string
@@ -60,8 +60,6 @@ export const projects: Project[] = [
     monogram: 'CH',
     className: 'chronos',
   },
-  // Projetos reservados para uma versão futura do portfólio:
-  /*
   {
     number: '04',
     semester: '4º semestre · 2025/2',
@@ -90,5 +88,18 @@ export const projects: Project[] = [
     monogram: 'AN',
     className: 'animus',
   },
-  */
+  {
+    number: '06',
+    semester: '6º semestre · 2026/2',
+    name: 'Shifu',
+    kind: 'Assistente virtual · Desenvolvimento de habilidades',
+    summary: 'Um assistente de aprendizagem que identifica o ponto de partida do estudante, propõe uma jornada de prática e acompanha sua evolução.',
+    challenge: 'A GSW queria explorar o uso de inteligência artificial na educação. O desafio era criar um mentor que entendesse o nível real de cada estudante e sustentasse o aprendizado sem entregar respostas prontas, com utilidade mesmo quando a IA estivesse indisponível.',
+    solution: 'A equipe desenvolveu o Shifu, um assistente para organizar objetivos e habilidades, propor diagnósticos e atividades práticas e acompanhar o progresso. O MVP usa Lógica de Programação como caso de validação.',
+    contribution: 'Atuei como Scrum Master e contribuí para fluxos de cadastro, confirmação de conta e recuperação de senha, infraestrutura de staging na AWS, CI e telemetria da aplicação.',
+    stack: ['React', 'TypeScript', 'TanStack Start', 'FastAPI', 'PostgreSQL', 'pgvector', 'AWS'],
+    url: 'https://github.com/CtrI-Alt-Del/shifu',
+    monogram: 'SH',
+    className: 'shifu',
+  },
 ]

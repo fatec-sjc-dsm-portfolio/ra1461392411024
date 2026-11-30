@@ -24,7 +24,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
           <div><Label>O DESAFIO</Label><p>{project.challenge}</p></div>
           <div><Label>A SOLUÇÃO</Label><p>{project.solution}</p></div>
           <div className="detail-contribution"><Label>MINHA CONTRIBUIÇÃO</Label><p>{project.contribution}</p></div>
-          <div className="detail-soft-skills"><Label>SOFT SKILLS</Label><p>{project.softSkills}</p></div>
+          {project.softSkills && <div className="detail-soft-skills"><Label>SOFT SKILLS</Label><p>{project.softSkills}</p></div>}
         </div>
         <div className="detail-side">
           <Label>HARD SKILLS · TECNOLOGIAS</Label>
