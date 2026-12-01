@@ -12,7 +12,7 @@ export function PersonalSection() {
       <div className="hero-layout">
         <div className="hero-copy">
           <p className="hero-kicker">DESENVOLVIMENTO DE SOFTWARE · DSM</p>
-          <h1 id="personal-title">Gabriel<br /><span>Oliveira</span><i>.</i></h1>
+          <h1 id="personal-title">Gabriel<br /><span>Oliveira</span></h1>
           <p className="hero-lede">Desenvolvedor full stack em formação. Construo aplicações que conectam <em>ideias, pessoas e soluções reais.</em></p>
           <div className="hero-actions">
             <LinkButton href="#academica" variant="primary">Conheça minha trajetória <Icon name="arrow" /></LinkButton>

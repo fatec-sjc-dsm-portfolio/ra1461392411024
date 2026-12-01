@@ -5,7 +5,7 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <a className="brand" href="#pessoal" aria-label="Gabriel Oliveira, início">
-          <span>Gabriel Oliveira<span className="brand-period">.</span></span>
+          <span>Gabriel Oliveira</span>
         </a>
         <nav className="main-nav" aria-label="Navegação principal">
           <a href="#pessoal">Pessoal</a>
